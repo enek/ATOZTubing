@@ -2,7 +2,7 @@
 
 Source for the ATOZ Tubing Services Ltd. website: **https://www.atoztubingservices.com/**
 
-It's a single-page static site (plain HTML, CSS and JavaScript) built on the [Start Bootstrap "Grayscale"](https://startbootstrap.com/theme/grayscale) theme (Bootstrap 3 + jQuery). There's no build step, no server code and no database.
+It's a static site in a single `index.html` file (HTML, CSS and a small script all in that one file) plus the images in `img/`. There are no frameworks, no build step, no server code and no database. The only outside resource is the Barlow font from Google Fonts.
 
 ---
 
@@ -69,23 +69,20 @@ Preview locally before pushing — whatever is pushed to `gh-pages` goes live.
 
 ## Where things are
 
+The site has five "pages" — Home, Thread Cop, ESP Spooling Divisions, Careers and Contact. They're all in `index.html`, each in its own `<div class="view" id="view-...">`, and the script at the bottom of the file shows one at a time. Each page has its own link: `/#threadcop`, `/#esp`, `/#careers`, `/#contact`.
+
 | What you want to change | Where |
 |---|---|
-| Page title, navigation, all text sections (About, Services, Safety, Contact) | `index.html` (each section is a `<section id="...">`) |
-| Footer / copyright year | Bottom of `index.html` (`<footer>`) |
-| Colours, fonts, spacing | `css/grayscale.css` (`index.html` loads this file) |
-| Logos and photos | `img/` (`intro-bg.jpg` is the large header background; `img/ATOZLOGO.ai` is the logo's Illustrator source file) |
-| Service brochures (PDFs linked from the Services section) | `files/brochure1.pdf` (Connection Supervision), `files/brochure2.pdf` (Computer Torque Monitoring) |
-| Map centre, zoom and marker pin | `js/grayscale.js` (`google.maps.LatLng(...)` for the centre, `setZoom(...)`, and `myLatLng` for the marker pin) |
-| Bootstrap, jQuery, Font Awesome | `vendor/` — third-party libraries, don't edit |
+| Page title and search-engine description | Top of `index.html` (`<title>` and `<meta name="description">`) |
+| Text on any page | `index.html`, inside that page's `view-...` block |
+| Phone number / email | `index.html` — search for `tel:+17809032869` and `safety_hr@` (each appears in several places) |
+| Footer | Bottom of `index.html` (`<footer>`) |
+| Colours, fonts, spacing | The `<style>` block at the top of `index.html` (the colours are the `--` variables at the start; the second set is for dark mode) |
+| Logo | `img/atoz-logo.png` (`img/ATOZLOGO.ai` is the Illustrator source file) |
+| Photos | `img/truck-hero.jpg`, `img/truck-gallery.jpg`, `img/wellhead.jpg`, `img/rig-floor.jpg`, `img/pumpjack.jpg` — uploading a file with the same name replaces it |
+| Old service brochures | `files/brochure1.pdf`, `files/brochure2.pdf` — no longer linked from the site, kept in case anyone has the direct link |
 
-### Contact form
-
-The contact form in `index.html` doesn't send email itself. It posts to **Jotform** (form ID `62876919236268`, `action="https://submit.jotform.ca/submit/62876919236268/"`). Where submissions go, email notifications, and spam settings are managed in the Jotform account that owns that form, not in this repo. If you add or rename form fields, the matching fields must also exist in the Jotform form.
-
-### Google Map
-
-The map is loaded with a Google Maps JavaScript API key in the `<script>` tag near the bottom of `index.html`. The key belongs to a Google Cloud project; if the map stops loading, check that project's billing and API settings. Because the key is visible in this public repo, it should be restricted to the `www.atoztubingservices.com` domain (HTTP referrer restriction) in the Google Cloud Console.
+The new site has no contact form and no map. The old site's Jotform form (ID `62876919236268`) and Google Maps API key are no longer used and can be retired in their own accounts.
 
 ---
 
