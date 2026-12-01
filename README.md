@@ -80,7 +80,7 @@ The site has five "pages" — Home, Thread Cop, ESP Spooling Divisions, Careers 
 | Colours, fonts, spacing | The `<style>` block at the top of `index.html` (the colours are the `--` variables at the start; the second set is for dark mode) |
 | Logo | `img/atoz-logo.png` (`img/ATOZLOGO.ai` is the Illustrator source file) |
 | Browser-tab icon | `img/favicon-32.png` and `img/favicon.png` — the green drop cut from the logo |
-| Photos | `img/truck-hero.jpg`, `img/truck-gallery.jpg`, `img/wellhead.jpg`, `img/rig-floor.jpg`, `img/pumpjack.jpg` — uploading a file with the same name replaces it |
+| Photos | `img/truck-hero.jpg`, `img/truck-gallery.jpg` (ATOZ's own truck); `img/wellhead.jpg`, `img/thread-inspection.jpg`, `img/esp-spooling.jpg` (AI-generated illustrations; the Photos section intro says so) — uploading a file with the same name replaces it |
 | Old service brochures | `files/brochure1.pdf`, `files/brochure2.pdf` — no longer linked from the site, kept in case anyone has the direct link |
 
 The new site has no contact form and no map. The old site's Jotform form (ID `62876919236268`) and Google Maps API key are no longer used and can be retired in their own accounts.
