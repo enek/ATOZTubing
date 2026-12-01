@@ -192,10 +192,10 @@
       /* ---------- Gallery ---------- */
       .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; align-items: start; }
       .gallery figure { margin: 0; }
-      .gallery img { width: 100%; height: 210px; object-fit: cover; border-radius: 8px; }
-      /* The truck photo shows full-frame at its natural aspect ratio —
-         no fixed height, no cropping — so the full cab always shows. */
-      .gallery figure.truck-figure img { height: auto; }
+      /* Every photo uses the Peterbilt truck photo's 3:2 shape, so all four
+         line up at the same size. The truck photo is exactly 3:2, so the
+         full cab still always shows uncropped. */
+      .gallery img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 8px; }
       .gallery figcaption { font-size: 0.88rem; color: var(--ink-2); margin-top: 7px; }
 
       /* ---------- Careers ---------- */
@@ -402,15 +402,15 @@
               </figure>
               <figure>
                 <img loading="lazy" decoding="async" src="img/wellhead.jpg" alt="Illustration of two oilfield workers at a wellhead as a joint of tubing is lowered into the well" />
-                <figcaption>Illustration: tubing work at a wellhead</figcaption>
+                <figcaption>Tubing work at a wellhead</figcaption>
               </figure>
               <figure>
                 <img loading="lazy" decoding="async" src="img/thread-inspection.jpg" alt="Illustration of a thread inspector checking the threaded end of a tubing joint on a pipe rack" />
-                <figcaption>Illustration: thread inspection</figcaption>
+                <figcaption>Thread inspection</figcaption>
               </figure>
               <figure>
                 <img loading="lazy" decoding="async" src="img/esp-spooling.jpg" alt="Illustration of a reel of ESP power cable on a spooling truck at a prairie wellsite" />
-                <figcaption>Illustration: ESP cable spooling</figcaption>
+                <figcaption>ESP cable spooling</figcaption>
               </figure>
             </div>
           </div>
